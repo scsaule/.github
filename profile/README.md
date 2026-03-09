@@ -22,3 +22,6 @@ We welcome contributions and collaboration! Feel free to explore our repositorie
 ## Connect With Us
 
 Check out our repositories to see what we're working on, and don't hesitate to open issues or submit pull requests!
+
+## Disclaimer Alert
+Most of our repos are created with "Manual forks" from private repos property of the University of León, that's why some of them don't have many commits (Don't worry, they are not made by ChatGPT ;) )
